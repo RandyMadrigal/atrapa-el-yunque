@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no"
+    />
+    <title>¡Atrapa el Yunque!</title>
+    <meta name="description" content="Caen yunques, pianos y vacas. Tu paraguas no sirve de nada. ¿Cuánto aguantas?" />
+
+    <!-- Vista previa al compartir el enlace (WhatsApp, Facebook, X). Las direcciones deben ser completas -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content="¡Atrapa el Yunque! (no lo atrapes)" />
+    <meta property="og:description" content="Caen yunques, pianos y vacas. Tu paraguas no sirve de nada. ¿Cuánto aguantas?" />
+    <meta property="og:url" content="https://randymadrigal.github.io/atrapa-el-yunque/" />
+    <meta property="og:image" content="https://randymadrigal.github.io/atrapa-el-yunque/preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Un personaje con un paraguas diminuto bajo una lluvia de yunques, pianos y vacas" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="wrap">
+      <canvas id="c"></canvas>
+
+      <div id="menu" class="screen">
+        <h1>¡Atrapa el <br />Yunque!<small>(no lo atrapes)</small></h1>
+        <div class="card">
+          Del cielo caen <b>yunques</b>, <b>pianos</b>, <b>vacas</b> y
+          <b>cajas fuertes</b>.<br />
+          Tu paraguas es diminuto y no sirve de nada… excepto para hacer rebotar
+          <b>patitos</b> (¡puntos extra!).<br />
+          Fíjate en las sombras del suelo.<br /><br />
+          <span class="keys">←</span><span class="keys">→</span> o
+          <span class="keys">A</span><span class="keys">D</span> · mouse · o
+          arrastra el dedo
+        </div>
+        <button class="play" id="startBtn">¡Jugar!</button>
+      </div>
+
+      <div id="over" class="screen hidden">
+        <h1>¡Aplastado!</h1>
+        <div class="card">
+          <div id="killMsg">Te aplastó un yunque.</div>
+          <div class="big" id="finalScore">0 puntos</div>
+          <div id="bestMsg">Récord: 0</div>
+        </div>
+        <button class="play" id="againBtn">Otra vez</button>
+      </div>
+
+      <button id="mute" title="Sonido (M)">🔊</button>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
