@@ -51,6 +51,8 @@ button.play:active{transform:translate(4px,4px);box-shadow:2px 2px 0 #1a1a1a}
     justify-content:safe center;background:rgba(255,210,63,.8);
   }
   #mute{position:fixed}
+  /* El borde y la sombra del título tapan una letra tan pequeña */
+  h1 small{-webkit-text-stroke-width:2px;paint-order:stroke fill;text-shadow:2px 2px 0 #1a1a1a}
 }
 @media (max-height:480px){
   .screen{gap:12px;padding:12px}
